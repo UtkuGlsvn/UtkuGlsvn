@@ -47,6 +47,10 @@ I care about **clean architecture**, **shared code across platforms (KMP)**, and
 ![Room](https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Media3](https://img.shields.io/badge/ExoPlayer%20(Media3)-3DDC84?style=flat-square&logo=android&logoColor=white)
  
+<details>
+<summary><b>More tools &amp; practices</b></summary>
+<br/>
+
 **Architecture & networking**
  
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-555555?style=flat-square)
@@ -67,7 +71,9 @@ I care about **clean architecture**, **shared code across platforms (KMP)**, and
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white)
- 
+
+</details>
+
 ## 🚀 Products & Startups
  
 | Product | Role | Highlights |
@@ -89,18 +95,18 @@ More apps: [FoxyCode on Google Play](https://play.google.com/store/apps/develope
 - 👁️ **Computer vision experiments**: [Sudoku solver](https://github.com/UtkuGlsvn/sudokusolver) and [background removal](https://github.com/UtkuGlsvn/ImageBackgroundRemove) (OpenCV, TensorFlow, DeepLabV3)
  
 ## 📊 GitHub Stats
- 
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=UtkuGlsvn&show_icons=true&hide=contribs,issues&theme=tokyonight&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=UtkuGlsvn&show_icons=true&hide=contribs,issues&hide_border=true" alt="UtkuGlsvn's GitHub stats" height="165"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github_dark/3-stats.svg">
+    <img src="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" height="180"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=UtkuGlsvn&layout=compact&hide=html,css&theme=tokyonight&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UtkuGlsvn&layout=compact&hide=html,css&hide_border=true" alt="Top languages" height="165"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+    <img src="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Most used languages" height="180"/>
   </picture>
 </p>
- 
+
 ## 🎓 Education
  
 **B.Sc. in Computer Engineering**, Gazi University, Ankara (2015 – 2020)
@@ -108,4 +114,3 @@ More apps: [FoxyCode on Google Play](https://play.google.com/store/apps/develope
 ---
  
 <p align="center"><i>Thanks for stopping by. Feel free to reach out on LinkedIn! ⭐</i></p>
- 
