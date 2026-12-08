@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="286" viewBox="0 0 495 286" role="img" aria-label="utku glsvn's GitHub Stats">
+<title>utku glsvn's GitHub Stats</title>
+<style>
+  text { font-family: -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
+  .title { font-size: 20px; font-weight: 700; fill: #c9a4f5; }
+  .sub { font-size: 13px; fill: #a9adc9; }
+  .label { font-size: 15px; fill: #d9dbf1; }
+  .value { font-size: 15px; font-weight: 700; fill: #d9dbf1; }
+  .grade { font-size: 34px; font-weight: 800; fill: #8fb0f2; }
+  .fade { opacity: 0; animation: fadeIn .5s ease-out forwards; }
+  .ring { stroke-dasharray: 326.73; stroke-dashoffset: 326.73;
+           animation: fill 1.2s ease-out .4s forwards; }
+  @keyframes fadeIn { to { opacity: 1; } }
+  @keyframes fill { to { stroke-dashoffset: 186.32; } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade { animation: none; opacity: 1; }
+    .ring { animation: none; stroke-dashoffset: 186.32; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="494" height="285" rx="10" fill="#1f1f2e" stroke="#3b3b52"/>
+<text x="30" y="38" class="title">utku glsvn's GitHub Stats</text>
+<g class="fade" style="animation-delay:150ms"><svg x="30" y="55" width="16" height="16" viewBox="0 0 16 16"><path fill="#a9adc9" d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.376-.308.862 0 1.035.454C4.46 8.487 5.441 9.15 6.497 9.15c.274 0 .499-.218.49-.492-.032-1.034-.191-2.036-.483-2.99C5.958 3.894 6.637 1.858 8.53.276c.395-.33.942-.02 1.003.477Z"/></svg><text x="54" y="68" class="sub">Top repo: UtkuGlsvn/ComposeCountryC… (9★)</text></g>
+<g class="fade" style="animation-delay:300ms"><svg x="30" y="85" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg><text x="58" y="98" class="label">Total Stars</text><text x="300" y="98" class="value" text-anchor="end">26</text></g><g class="fade" style="animation-delay:420ms"><svg x="30" y="115" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg><text x="58" y="128" class="label">Total Commits</text><text x="300" y="128" class="value" text-anchor="end">471</text></g><g class="fade" style="animation-delay:540ms"><svg x="30" y="145" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></svg><text x="58" y="158" class="label">Total PRs</text><text x="300" y="158" class="value" text-anchor="end">38</text></g><g class="fade" style="animation-delay:660ms"><svg x="30" y="175" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7.25-3.25v3.5a.75.75 0 0 1-1.5 0v-3.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><text x="58" y="188" class="label">Total Issues</text><text x="300" y="188" class="value" text-anchor="end">9</text></g><g class="fade" style="animation-delay:780ms"><svg x="30" y="205" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></svg><text x="58" y="218" class="label">Contributed To</text><text x="300" y="218" class="value" text-anchor="end">2</text></g><g class="fade" style="animation-delay:900ms"><svg x="30" y="235" width="16" height="16" viewBox="0 0 16 16"><path fill="#8fb0f2" d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/></svg><text x="58" y="248" class="label">Account Age</text><text x="300" y="248" class="value" text-anchor="end">10 yrs</text></g>
+<circle cx="400" cy="186.0" r="52" fill="none" stroke="#34344a" stroke-width="7"/>
+<circle class="ring" cx="400" cy="186.0" r="52" fill="none" stroke="#ec8fa8" stroke-width="7"
+        stroke-linecap="round" transform="rotate(-90 400 186.0)"/>
+<text x="400" y="186.0" class="grade fade" style="animation-delay:800ms" text-anchor="middle" dominant-baseline="central">B</text>
+</svg>
