@@ -96,16 +96,7 @@ More apps: [FoxyCode on Google Play](https://play.google.com/store/apps/develope
  
 ## 📊 GitHub Stats
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github_dark/3-stats.svg">
-    <img src="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" height="180"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
-    <img src="https://raw.githubusercontent.com/UtkuGlsvn/UtkuGlsvn/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Most used languages" height="180"/>
-  </picture>
-</p>
+<a href="https://www.githubstats.tech"><img alt="UtkuGlsvn's GitHub Stats" src="https://www.githubstats.tech/api/card?username=UtkuGlsvn&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 
 ## 🎓 Education
  
