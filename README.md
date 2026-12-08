@@ -81,7 +81,7 @@ I care about **clean architecture**, **shared code across platforms (KMP)**, and
 | [**Letsee**](https://getletsee.com/en/) | Creator & Lead Mobile Engineer | Gamified anonymous-chat dating app; KMP shared domain, networking and state layers on Android and iOS; Python backend |
 | [**VoltDrop: Reflex Tap**](https://apps.apple.com/us/app/voltdrop-reflex-tap/id6837652983) | Founder, FoxyCode Studios | Reflex game with deterministic input handling and a shared game loop, built with KMP |
 | **Turkcell Lifebox** (via SolidIct) | Senior Android Dev & Tech Lead | Multi-module architecture, client-server sync, background file transfer, ANR and crash reduction |
-| **Astopia** | Co-founder & Lead Android Advisor | Built the V1 Android app from scratch, then led architecture through its high-growth phase |
+| **Astopia** | Co-founder & Mobile Team lead | Built the Android app from scratch, then led architecture through its high-growth phase |
 | **İyi Yaşa** | Senior Android Developer | Legacy Kotlin refactor, ExoPlayer video and podcast streaming, CI/CD pipelines |
 | **Benzin Litre** | Android Team Lead | Led the V1 (Java) to V2 (Kotlin) migration and managed the mobile team |
  
