@@ -1,0 +1,23 @@
+scripts/stats_card.py
+  s_e6d882a30750a5::t_cd925874369900 1-245
+.github/workflows/stats-card.yml
+  s_e6d882a30750a5::t_565ab3e5ecc63e 1-37
+README.md
+  s_e6d882a30750a5::t_b2409c9959b0cc 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "83ea4cc54ae8b483c7b924f60b986236dc2be9f6",
+  "prompts": {},
+  "sessions": {
+    "s_e6d882a30750a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b036883b-10dc-4d33-a9b9-1dd4818ff5b0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "utku glsvn <utku.glsvn@gmail.com>"
+    }
+  }
+}
